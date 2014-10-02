@@ -2,7 +2,7 @@
 
 If the drive is still responding to commands, you can enter boot mode by running the following:
 
->DriveCom.exe /drive=E /action=SetBootMode
+    DriveCom.exe /drive=E /action=SetBootMode
 
 where `E` is the drive letter. The LED will turn on and stay on, indicating you are in boot mode.
 
