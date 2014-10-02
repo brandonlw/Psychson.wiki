@@ -6,6 +6,7 @@ To set up a build environment, you need to:
 * Install [SDCC](http://sdcc.sourceforge.net/) (Small Device C Compiler) suite to `C:\Program Files\SDCC` (for building the firmware and patches).
 
 Run DriveCom as below to obtain information about your drive:
+
     DriveCom.exe /drive=E /action=GetInfo
 
 where `E` is the drive letter. This should tell you the type of controller you have (such as PS2251-03 (2303) -- the only type this software currently supports) and the unique ID for your flash chip.
