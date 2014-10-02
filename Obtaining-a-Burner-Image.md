@@ -12,6 +12,6 @@ z can be either:
 * `4KM` -- indicates this is for 4K NAND chips.
 * `M` -- indicates this is for 8K NAND chips.
 
-All versions of the [Patriot 8GB Supersonic Xpress](http://bit.ly/badusb4you) drive (in fact, all USB 3.0 drives) seen so far require an 8K burner. An example of a burner image would be BN03V104M.BIN.
+All versions of the [Patriot 8GB Supersonic Xpress](http://bit.ly/badusb4you) drive (in fact, all USB 3.0 drives) seen so far require an 8K burner. An example of a burner image would be `BN03V104M.BIN`.
 
 See the [Useful Links](https://github.com/adamcaudill/Psychson/wiki/Useful-Links) section for ideas on where to download this image.
