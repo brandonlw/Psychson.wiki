@@ -2,6 +2,6 @@ See the Rubber Ducky and Duckencoder documentation for how to create an `inject.
 
 You can embed this script into the custom firmware by running:
 
->EmbedPayload.exe inject.bin fw.bin
+    EmbedPayload.exe inject.bin fw.bin
 
 Where `inject.bin` is your compiled Rubber Ducky script and `fw.bin` is the custom firmware image.
