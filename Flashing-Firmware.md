@@ -2,7 +2,7 @@ To flash firmware to the drive, you must first have a "burner" image capable of 
 
 Once you have the burner image and firmware image, flash it by running:
 
->DriveCom.exe /drive=[letter] /action=SendFirmware /burner=[burner] /firmware=[firmware]
+    DriveCom.exe /drive=[letter] /action=SendFirmware /burner=[burner] /firmware=[firmware]
 
 where `[letter]` is the drive letter, `[burner]` is the burner image name, and `[firmware]` is the firmware image name.
 
