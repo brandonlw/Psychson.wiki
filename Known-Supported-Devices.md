@@ -10,3 +10,10 @@ Based on user feedback, the following devices have been found to have a supporte
 * Toshiba TransMemory-MX™ Black 16 GB
 * Patriot Stellar 64 Gb Phison
 * Silicon Power 32G
+
+Devices known to be incompatible:
+
+* *All Phison-based USB 2.0 devices*
+
+
+**Note:** The authors and contributors to the project make no guarantee that any specific device is support, this information is provided on a best-effort basis and may be incorrect. The end user is responsible for any damages or loss as a result of apply patches or using custom firmware.
