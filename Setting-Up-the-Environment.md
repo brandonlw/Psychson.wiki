@@ -14,4 +14,4 @@ where `E` is the drive letter. This should tell you the type of controller you h
 To perform flashing operations with the tools, you will need a burner image appropriate for your drive.
 You will need to know the type of controller you have and the page size for your flash chip (2K, 4K, 8K). See [Obtaining a Burner Image](https://github.com/adamcaudill/Psychson/wiki/Obtaining-a-Burner-Image) for more information.
 
-The [Patriot 8GB Supersonic Xpress](http://bit.ly/badusb4you) drive typically uses an 8K burner image.
+The [Patriot 8GB Supersonic Xpress](http://www.amazon.com/gp/product/B005EWB15W/) drive typically uses an 8K burner image.
