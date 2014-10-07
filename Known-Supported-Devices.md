@@ -1,6 +1,6 @@
 Based on user feedback, the following devices are known to work with this code:
 
-* Patriot 8GB Supersonic Xpress
+* Patriot 8GB Supersonic Xpress (with PS2251-03 (2303) controller)
 
 Based on user feedback, the following devices have been found to have a supported controller:
 
