@@ -9,6 +9,7 @@ Based on user feedback, the following devices have been found to have a supporte
 * Silicon power marvel M60 64GB
 * Toshiba TransMemory-MX™ Black 16 GB
 * Patriot Stellar 64 Gb Phison 
+* [SanDisk Ultra 16Gb USB 3.0](http://www.walmart.com/ip/SanDisk-16GB-Ultra-USB-3.0-Flash-Drive/37668267)
 
 Devices known to be incompatible:
 
