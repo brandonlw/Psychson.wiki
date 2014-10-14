@@ -10,6 +10,7 @@ Based on user feedback, the following devices have been found to have a supporte
 * Toshiba TransMemory-MX™ Black 16 GB
 * Patriot Stellar 64 Gb Phison 
 * [SanDisk Ultra 16Gb USB 3.0](http://www.walmart.com/ip/SanDisk-16GB-Ultra-USB-3.0-Flash-Drive/37668267)
+* Toshiba TransMemory-MX USB 3.0 16GB 
 
 Devices known to be incompatible:
 
@@ -18,7 +19,7 @@ Devices known to be incompatible:
 Devices to be confirmed (read these ones have the PS2251-03 (2303) controller)
 * [Kingston Digital 8GB 100 G3 USB 3.0 DataTraveler (DT100G3/8GB)](http://www.amazon.com/Kingston-Digital-8GB-DataTraveler-DT100G3/dp/B00C5K8DM0)
 
-Brands asked for a list of PS2251-03 Devices via support Requests:
+Brands asked for a list of PS2251-03 Devices via support requests:
 * Transcend: They do not use any PS2251-03 
 * Kingston: They will not tell due to their Company policy
 * San Disk: pending
