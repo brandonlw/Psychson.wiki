@@ -25,3 +25,5 @@ Brands asked for a list of PS2251-03 Devices via support requests:
 * Corsair: Support staff will try to collect information for me
 
 **Note:** The authors and contributors to the project make no guarantee that any specific device is support, this information is provided on a best-effort basis and may be incorrect. The end user is responsible for any damages or loss as a result of apply patches or using custom firmware.
+
+Also note that if you buy a confirmed device, you might not end up with one with the PS2251-03, as manufacturers seem to use different controllers even with same device models.
