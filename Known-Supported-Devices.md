@@ -25,7 +25,7 @@ Brands asked for a list of PS2251-03 Devices via support requests:
 * Transcend: They do not use any PS2251-03 
 * Verbatim: They will not tell due to their company policy
 * Kingston: They will not tell due to their company policy
-* San Disk: pending
+* San Disk: Case is handled by a layer 3 technician.
 * Corsair: Support staff will try to collect information for me
 
 **Note:** The authors and contributors to the project make no guarantee that any specific device is support, this information is provided on a best-effort basis and may be incorrect. The end user is responsible for any damages or loss as a result of apply patches or using custom firmware.
