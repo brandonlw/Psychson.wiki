@@ -7,11 +7,14 @@ Based on user feedback, the following devices have been found to have a supporte
 * Patriot 8GB Supersonic Xpress
 * Kingston DataTraveler 3.0 T111 8GB
 * Silicon power marvel M60 64GB
-* Toshiba TransMemory-MX™ Black 16 GB
 * Patriot Stellar 64 Gb Phison 
 * [SanDisk Ultra 16Gb USB 3.0](http://www.walmart.com/ip/SanDisk-16GB-Ultra-USB-3.0-Flash-Drive/37668267)
 * Toshiba TransMemory-MX USB 3.0 16GB 
 * Kingston DataTraveler G4 64 GB (@mertsarica)
+
+Based on user testing, the following devices have a PS2251-03 (2303) controller but are not booting with the necessary firmware version 1.03.53:
+
+* Toshiba TransMemory-MX™ Black 16 GB
 
 Devices known to be incompatible:
 
