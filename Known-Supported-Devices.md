@@ -8,8 +8,6 @@ Based on user feedback, the following devices have been found to have a supporte
 * Kingston DataTraveler 3.0 T111 8GB
 * Silicon power marvel M60 64GB
 * Patriot Stellar 64 Gb Phison 
-* [SanDisk Ultra 16Gb USB 3.0 SDCZ48-016G](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-58775959)
-* Toshiba TransMemory-MX™ Black 16 GB
 * [Toshiba TransMemory-MX USB 3.0 16GB ](https://github.com/adamcaudill/Psychson/issues/14)
 * [Kingston DataTraveler G4 64 GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59047366)
 * [Patriot PSF16GXPUSB Supersonic Xpress 16GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59252969)
@@ -17,7 +15,7 @@ Based on user feedback, the following devices have been found to have a supporte
 
 Based on user testing, the following devices have a PS2251-03 (2303) controller but are not booting with the necessary firmware version 1.03.53:
 
-* SanDisk Ultra 16Gb USB 3.0
+* [SanDisk Ultra 16Gb USB 3.0 SDCZ48-016G](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-58775959)
 
 Devices known to be incompatible:
 
