@@ -17,6 +17,7 @@ Based on user feedback, the following devices have been found to have a supporte
 Based on user testing, the following devices have a PS2251-03 (2303) controller but are not booting with the necessary firmware version 1.03.53:
 
 * [SanDisk Ultra 16Gb USB 3.0 SDCZ48-016G](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-58775959)
+* Kingston Digital 8GB USB 3.0 DataTraveler (DT100G3/8GB) - Uses PS2251-03
 
 Devices known to be incompatible:
 
