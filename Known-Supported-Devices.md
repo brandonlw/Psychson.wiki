@@ -13,11 +13,11 @@ Based on user feedback, the following devices have been found to have a supporte
 * [Kingston DataTraveler G4 64 GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59047366)
 * [Patriot PSF16GXPUSB Supersonic Xpress 16GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59252969)
 * [Silicon Power 32GB Blaze B30 (SP032GBUF3B30V1K)](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-57919094)
+* Kingston Digital 8GB USB 3.0 DataTraveler (DT100G3/8GB) - Uses PS2251-03 (WARNING: Kingston also use PS2251-07 in manufacturing this device, be careful if you buy it. By the way, the DriveCom.exe does not work for it, you need use Phison MPALL Tools to burn the firmware.)
 
 Based on user testing, the following devices have a PS2251-03 (2303) controller but are not booting with the necessary firmware version 1.03.53:
 
 * [SanDisk Ultra 16Gb USB 3.0 SDCZ48-016G](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-58775959)
-* Kingston Digital 8GB USB 3.0 DataTraveler (DT100G3/8GB) - Uses PS2251-03
 
 Devices known to be incompatible:
 
