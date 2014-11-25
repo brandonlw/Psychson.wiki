@@ -24,7 +24,7 @@ Based on user testing, the following devices have a PS2251-03 (2303) controller 
 Devices known to be incompatible:
 
 * *All Phison-based USB 2.0 devices*
-* Kingston Digital 8GB USB 3.0 DataTraveler (DT100G3/8GB) - Uses PS2251-07
+* Kingston Digital 8GB/64GB USB 3.0 DataTraveler (DT100G3/8GB and /64GB) - Uses PS2251-07
 
 **Note:** The authors and contributors to the project make no guarantee that any specific device is support, this information is provided on a best-effort basis and may be incorrect. The end user is responsible for any damages or loss as a result of apply patches or using custom firmware.
 
