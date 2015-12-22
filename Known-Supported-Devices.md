@@ -4,7 +4,7 @@ Based on user feedback, the following devices are known to work with this code:
 
 Based on user feedback, the following devices have been found to have a supported controller:
 
-* Patriot 8GB Supersonic Xpress*
+* Patriot 8GB Supersonic Xpress* ( Almost all now are 2307 on Amazon [bought 9 from all 9 sellers] )
 * Kingston DataTraveler 3.0 T111 8GB
 * Silicon power marvel M60 64GB
 * Patriot Stellar 64 Gb Phison 
