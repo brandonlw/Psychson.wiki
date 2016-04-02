@@ -26,6 +26,7 @@ Devices known to be incompatible:
 * *All Phison-based USB 2.0 devices*
 * Kingston Digital 8GB/64GB USB 3.0 DataTraveler (DT100G3/8GB and /64GB) - Uses PS2251-07
 * Kingston Technology 64GB USB 3.1 DataTraveler Micro 3.1 - Uses PS2251-07 (Tested 9pc: https://twitter.com/pascal_gujer/status/714240376865947649)
+* Toshiba TransMemory-MX USB 3.0 32GB (single piece tested, 2307)
 
 **Note:** The authors and contributors to the project make no guarantee that any specific device is supported. This information is provided on a best-effort basis and may be incorrect. The end user is responsible for any damages or loss as a result of apply patches or using custom firmware.
 
