@@ -12,7 +12,7 @@ Based on user feedback, the following devices have been found to have a supporte
 * [Toshiba TransMemory-MX USB 3.0 8GB (May ship with 2307)](https://github.com/adamcaudill/Psychson/issues/14)
 * [Kingston DataTraveler G4 64 GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59047366)
 * [Patriot PSF16GXPUSB Supersonic Xpress 16GB](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-59252969)
-* [Silicon Power 32GB Blaze B30 (SP032GBUF3B30V1K)](https://github.com/adamcaudill/Psychson/issues/4#issuecomment-57919094)
+* [Silicon Power 32GB Blaze B30 (SP032GBUF3B30V1K) (May ship with 2307)] (https://github.com/adamcaudill/Psychson/issues/4#issuecomment-57919094)
 * Kingston Digital 8GB USB 3.0 DataTraveler (DT100G3/8GB)* - Using PS2251-03 (By the way, the DriveCom.exe does not work for it, you need use Phison MPALL Tools to burn the firmware.)
 * Verbatim STORE N GO 32GB USB 3.0
 * Verbatim STORE N GO V3 8GB USB 3.0 (May ship with 2307)
