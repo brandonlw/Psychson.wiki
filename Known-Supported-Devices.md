@@ -1,6 +1,6 @@
 Worth noting: some of the USB sticks below marked as 2303 may more recently ship with 2307 chips.  
 
-**2303 Chip:** 
+**2303 Chip:**  
 Kingston DataTraveler 3.0 T111 8GB  
 Silicon power marvel M60 64GB  
 Toshiba TransMemory-MX™ Black 16 GB  
