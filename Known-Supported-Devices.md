@@ -8,8 +8,7 @@ Patriot Stellar 64 Gb Phison
 Silicon Power32G  
 Sandisk Ultra 16GB USB 3.0   
 
-Confirmed not working: 
-**2307 Chip:** 
+**2307 Chip:** (i.e. not supported)  
 Kingston DataTraveler 100 G3 8GB  
 Kingston DataTraveler 100G3 16GB  
 Kingstone DataTraveler DTM30 16GB  
