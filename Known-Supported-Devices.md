@@ -6,7 +6,7 @@ Silicon power marvel M60 64GB
 Toshiba TransMemory-MX™ Black 16 GB  
 Patriot Stellar 64 Gb Phison  
 Silicon Power32G  
-Sandisk Ultra 16GB USB 3.0   
+Sandisk Ultra 16GB USB 3.0
 
 **2307 Chip:** (i.e. not supported)  
 Kingston DataTraveler 100 G3 8GB  
