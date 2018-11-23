@@ -1,4 +1,4 @@
-Worth noting: some of the USB sticks below marked as 2303 may more recently ship with 2307 chips.  
+Worth noting: some of the USB sticks below marked as 2303 may more recently ship with 2307 and 2309 chips.  
 
 **2303 Chip:**  
 Kingston DataTraveler 3.0 T111 8GB  
@@ -14,3 +14,6 @@ Kingstone DataTraveler DTM30 16GB
 Silicon Power M01 32GB  
 Silicon Power M01 8GB Y  
 Silicon Power M01 8GB X  
+
+**2309 Chip** (i.e. not supported)
+Silicon Power BLAZE B30 32GB USB 3.1
