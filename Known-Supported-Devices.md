@@ -17,3 +17,4 @@ Silicon Power M01 8GB X
 
 **2309 Chip** (i.e. not supported)
 Silicon Power BLAZE B30 32GB USB 3.1
+Wtf why am i able to edit this
