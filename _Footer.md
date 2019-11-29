@@ -1,1 +1,1 @@
-Why is everyone able to edit the footer?
+Why is everyone able to edit the footer? Yeah, why?
