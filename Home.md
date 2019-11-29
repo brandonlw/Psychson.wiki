@@ -19,3 +19,5 @@ Welcome to the wiki! Information on how to use the code in this repository is be
 [[Restoring to Stock Firmware]]
 
 [[Useful Links]]
+
+Not many devices are supported yet, But if you know one. Please open an issue in [Issues](https://github.com/brandonlw/Psychson/issues/new) page.
