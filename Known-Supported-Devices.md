@@ -1,5 +1,8 @@
 Worth noting: some of the USB sticks below marked as 2303 may more recently ship with 2307 and 2309 chips.  
 
+**IMPORTANT**
+Phison 2303 (2251-03) Chips has stopped production. No longer selling, rarely on the markets.
+
 **2303 Chip:**  
 Kingston DataTraveler 3.0 T111 8GB  
 Silicon power marvel M60 64GB  
