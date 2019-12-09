@@ -13,3 +13,4 @@ bruh
 bro
 
 i want to die
+SUBSCRIBE TO PEWDIEPIE
