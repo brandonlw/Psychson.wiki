@@ -13,3 +13,5 @@ bruh
 bro
 
 i want to die
+
+me too, ill probably make a usb stick that blows up when it finds tentacle porn
