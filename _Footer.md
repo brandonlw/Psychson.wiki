@@ -36,3 +36,4 @@ function onPlayerReady(event) {
 // Why is there an attempted rick roll here?
 //second the above, assume skid unfamiliar with gi? Wiki? HTML lol?
 //lmao
+//Good try
